@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Fredoka', sans-serif;
+  }
+
+  .font-arabic {
+    font-family: 'Amiri', serif;
+    direction: rtl;
+  }
+}
+
+.bouncy-btn {
+  transition: transform 180ms cubic-bezier(0.34, 1.56, 0.64, 1), background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.bouncy-btn:hover {
+  transform: translateY(-2px);
+}
+
+.bouncy-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.bouncy-card {
+  transition: transform 200ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 200ms ease, border-color 150ms ease;
+}
+
+.bouncy-card:hover {
+  transform: translateY(-3px);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bouncy-btn,
+  .bouncy-card {
+    transition: none;
+  }
+  .bouncy-btn:hover,
+  .bouncy-card:hover {
+    transform: none;
+  }
+}
+
+/* 3D Flip Card utility for Pertanyaan Pemantik */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix MEDIA PEMBELALAJARAN INTERAKTIF",
+  "description": "Media pembelajaran interaktif Pendidikan Agama Islam Kelas XII SMAN 2 Kuala Mandor B tentang Sabar dalam Menghadapi Ujian dan Cobaan, dilengkapi simulasi, kuis 3 level, mini game, dan papan refleksi terhubung Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
